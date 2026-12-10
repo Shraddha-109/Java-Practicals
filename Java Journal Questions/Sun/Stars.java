@@ -1,0 +1,1 @@
+package Sun; public class Stars { public void displayStars(){System.out.println("Stars shine in the sky");}}

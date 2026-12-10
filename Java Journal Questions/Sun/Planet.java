@@ -1,0 +1,1 @@
+package Sun; public class Planet { public void displayPlanet(){System.out.println("Planets revolve around the Sun");}}

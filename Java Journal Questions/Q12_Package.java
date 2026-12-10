@@ -1,0 +1,1 @@
+import Sun.*; public class Q12_Package { public static void main(String[] args){ Stars s=new Stars(); Planet p=new Planet(); s.displayStars(); p.displayPlanet(); }}
